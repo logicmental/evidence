@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="YOUR NOTES" xml:space="preserve"><value>ВАШИ ЗАМЕТКИ</value></data>
+  <data name="Search notes" xml:space="preserve"><value>Поиск заметок</value></data>
+  <data name="Bold" xml:space="preserve"><value>Жирный</value></data>
+  <data name="Italic" xml:space="preserve"><value>Курсив</value></data>
+  <data name="Inline code" xml:space="preserve"><value>Встроенный код</value></data>
+  <data name="Markdown link" xml:space="preserve"><value>Ссылка Markdown</value></data>
+  <data name="Heading 1" xml:space="preserve"><value>Заголовок 1</value></data>
+  <data name="Heading 2" xml:space="preserve"><value>Заголовок 2</value></data>
+  <data name="List" xml:space="preserve"><value>Список</value></data>
+  <data name="Quote" xml:space="preserve"><value>Цитата</value></data>
+  <data name="Undo" xml:space="preserve"><value>Отменить</value></data>
+  <data name="Redo" xml:space="preserve"><value>Повторить</value></data>
+  <data name="App developer" xml:space="preserve"><value>Разработчик приложения</value></data>
+  <data name="Select a destination folder, then drop a note here to move it" xml:space="preserve"><value>Выберите папку назначения и перетащите сюда заметку</value></data>
+  <data name="Images" xml:space="preserve"><value>Изображения</value></data>
+  <data name="Audio" xml:space="preserve"><value>Аудио</value></data>
+  <data name="Video" xml:space="preserve"><value>Видео</value></data>
+  <data name="All files" xml:space="preserve"><value>Все файлы</value></data>
+  <data name="All tags" xml:space="preserve"><value>Все теги</value></data>
+  <data name="Notes" xml:space="preserve"><value>Заметки</value></data>
+  <data name="New note" xml:space="preserve"><value>Новая заметка</value></data>
+  <data name="Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Read-only" xml:space="preserve"><value>Только чтение</value></data>
+  <data name="Edit" xml:space="preserve"><value>Редактировать</value></data>
+  <data name="Lock text editing of this note" xml:space="preserve"><value>Заблокировать редактирование текста заметки</value></data>
+  <data name="Editing is locked. Click to unlock." xml:space="preserve"><value>Редактирование заблокировано. Нажмите, чтобы разблокировать.</value></data>
+  <data name="Copy text without Markdown markup" xml:space="preserve"><value>Копировать текст без Markdown-разметки</value></data>
+  <data name="Copied without Markdown markup" xml:space="preserve"><value>Скопировано без Markdown-разметки</value></data>
+  <data name="Copy text with Markdown markup" xml:space="preserve"><value>Копировать текст с Markdown-разметкой</value></data>
+  <data name="Copied with Markdown markup" xml:space="preserve"><value>Скопировано с Markdown-разметкой</value></data>
+  <data name="Unlock the note to rename it." xml:space="preserve"><value>Разблокируйте заметку, чтобы переименовать.</value></data>
+  <data name="Source code and preview side by side" xml:space="preserve"><value>Исходный код и предпросмотр рядом</value></data>
+  <data name="Show the formatted note only" xml:space="preserve"><value>Показывать только оформленную заметку</value></data>
+  <data name="Source and preview" xml:space="preserve"><value>Исходный код и предпросмотр</value></data>
+  <data name="Remove unused attachments" xml:space="preserve"><value>Удалить неиспользуемые вложения</value></data>
+  <data name="No unused attachments" xml:space="preserve"><value>Неиспользуемых вложений нет</value></data>
+  <data name="Unlock encrypted notes before cleaning up attachments." xml:space="preserve"><value>Разблокируйте зашифрованные заметки перед очисткой вложений.</value></data>
+  <data name="Attachments that no note references anymore: %1" xml:space="preserve"><value>Вложения, на которые больше не ссылается ни одна заметка: %1</value></data>
+  <data name="Delete these files permanently?" xml:space="preserve"><value>Удалить эти файлы безвозвратно?</value></data>
+  <data name="Removed %1 unused attachments" xml:space="preserve"><value>Удалено неиспользуемых вложений: %1</value></data>
+  <data name="Could not copy the text." xml:space="preserve"><value>Не удалось скопировать текст.</value></data>
+  <data name="Nothing to copy" xml:space="preserve"><value>Нечего копировать</value></data>
+  <data name="Unlock the note to copy its text." xml:space="preserve"><value>Разблокируйте заметку, чтобы скопировать текст.</value></data>
+  <data name="Resize" xml:space="preserve"><value>Изменить размер</value></data>
+  <data name="Auto-save" xml:space="preserve"><value>Автосохранение</value></data>
+  <data name="Off" xml:space="preserve"><value>Выкл.</value></data>
+  <data name="Find in note" xml:space="preserve"><value>Поиск в заметке</value></data>
+  <data name="Find next" xml:space="preserve"><value>Найти далее</value></data>
+  <data name="No matching text" xml:space="preserve"><value>Совпадений нет</value></data>
+  <data name="Match found" xml:space="preserve"><value>Совпадение найдено</value></data>
+  <data name="Could not display the attachment." xml:space="preserve"><value>Не удалось показать вложение.</value></data>
+  <data name="Could not open the link." xml:space="preserve"><value>Не удалось открыть ссылку.</value></data>
+  <data name="Could not copy the attachment into this notes folder." xml:space="preserve"><value>Не удалось скопировать вложение в папку заметок.</value></data>
+  <data name="Could not create the folder." xml:space="preserve"><value>Не удалось создать папку.</value></data>
+  <data name="Could not encrypt the note." xml:space="preserve"><value>Не удалось зашифровать заметку.</value></data>
+  <data name="Could not export the selected notes." xml:space="preserve"><value>Не удалось экспортировать выбранные заметки.</value></data>
+  <data name="Attachment" xml:space="preserve"><value>Вложение</value></data>
+  <data name="Notes location..." xml:space="preserve"><value>Папка заметок...</value></data>
+  <data name="Choose the default folder for your notes" xml:space="preserve"><value>Выбрать папку для хранения заметок по умолчанию</value></data>
+  <data name="Trash" xml:space="preserve"><value>Корзина</value></data>
+  <data name="All notes" xml:space="preserve"><value>Все заметки</value></data>
+  <data name="Folders" xml:space="preserve"><value>Папки</value></data>
+  <data name="Tags" xml:space="preserve"><value>Теги</value></data>
+  <data name="More" xml:space="preserve"><value>Ещё</value></data>
+  <data name="New folder" xml:space="preserve"><value>Новая папка</value></data>
+  <data name="New category" xml:space="preserve"><value>Новая категория</value></data>
+  <data name="Folder name" xml:space="preserve"><value>Название папки</value></data>
+  <data name="Name" xml:space="preserve"><value>Название</value></data>
+  <data name="Markdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="Existing template" xml:space="preserve"><value>Существующий шаблон</value></data>
+  <data name="Template" xml:space="preserve"><value>Шаблон</value></data>
+  <data name="Blank" xml:space="preserve"><value>Пустая</value></data>
+  <data name="Open note" xml:space="preserve"><value>Открыть заметку</value></data>
+  <data name="Attach file" xml:space="preserve"><value>Прикрепить файл</value></data>
+  <data name="Templates" xml:space="preserve"><value>Шаблоны</value></data>
+  <data name="Encrypt note" xml:space="preserve"><value>Зашифровать заметку</value></data>
+  <data name="Remove password" xml:space="preserve"><value>Снять пароль</value></data>
+  <data name="Untitled" xml:space="preserve"><value>Безымянная заметка</value></data>
+  <data name="Protect folder" xml:space="preserve"><value>Защитить папку</value></data>
+  <data name="Unlock folder" xml:space="preserve"><value>Разблокировать папку</value></data>
+  <data name="Lock folder" xml:space="preserve"><value>Заблокировать папку</value></data>
+  <data name="Unlock the folder before creating a note." xml:space="preserve"><value>Разблокируйте папку перед созданием заметки.</value></data>
+  <data name="The password is incorrect." xml:space="preserve"><value>Неверный пароль.</value></data>
+  <data name="A note in this folder uses a different password." xml:space="preserve"><value>Одна из заметок в папке защищена другим паролем.</value></data>
+  <data name="Folder protected." xml:space="preserve"><value>Папка защищена.</value></data>
+  <data name="Could not protect the folder." xml:space="preserve"><value>Не удалось защитить папку.</value></data>
+  <data name="Unlock note" xml:space="preserve"><value>Разблокировать заметку</value></data>
+  <data name="Lock note" xml:space="preserve"><value>Заблокировать заметку</value></data>
+  <data name="Link note" xml:space="preserve"><value>Связать заметки</value></data>
+  <data name="Link notes" xml:space="preserve"><value>Связать заметки</value></data>
+  <data name="Graph" xml:space="preserve"><value>Граф</value></data>
+  <data name="Export" xml:space="preserve"><value>Экспорт</value></data>
+  <data name="Saved automatically" xml:space="preserve"><value>Сохранено автоматически</value></data>
+  <data name="Saved" xml:space="preserve"><value>Сохранено</value></data>
+  <data name="New subfolder" xml:space="preserve"><value>Новая подпапка</value></data>
+  <data name="Create a subfolder inside the selected folder" xml:space="preserve"><value>Создать подпапку внутри выбранной папки</value></data>
+  <data name="Remove from note" xml:space="preserve"><value>Удалить из заметки</value></data>
+  <data name="Attachment removed" xml:space="preserve"><value>Вложение удалено из заметки</value></data>
+  <data name="Align left" xml:space="preserve"><value>По левому краю</value></data>
+  <data name="Align center" xml:space="preserve"><value>По центру</value></data>
+  <data name="Align right" xml:space="preserve"><value>По правому краю</value></data>
+  <data name="Subfolder in" xml:space="preserve"><value>Подпапка в</value></data>
+  <data name="Insert image or GIF" xml:space="preserve"><value>Вставить картинку или GIF</value></data>
+  <data name="All folders" xml:space="preserve"><value>Все папки</value></data>
+  <data name="Tags, separated by commas" xml:space="preserve"><value>Теги через запятую</value></data>
+  <data name="No backlinks" xml:space="preserve"><value>Нет обратных ссылок</value></data>
+  <data name="Choose a note to link" xml:space="preserve"><value>Выберите заметку для связи</value></data>
+  <data name="Enter a valid template name." xml:space="preserve"><value>Введите допустимое название шаблона.</value></data>
+  <data name="Password" xml:space="preserve"><value>Пароль</value></data>
+  <data name="Confirm password" xml:space="preserve"><value>Повторите пароль</value></data>
+  <data name="Passwords do not match." xml:space="preserve"><value>Пароли не совпадают.</value></data>
+  <data name="The password cannot be empty." xml:space="preserve"><value>Пароль не может быть пустым.</value></data>
+  <data name="The password is incorrect or the note is damaged." xml:space="preserve"><value>Неверный пароль или файл заметки повреждён.</value></data>
+  <data name="No linked notes yet" xml:space="preserve"><value>Связанных заметок пока нет</value></data>
+  <data name="Current note" xml:space="preserve"><value>Текущая заметка</value></data>
+  <data name="Selected notes" xml:space="preserve"><value>Выбранные заметки</value></data>
+  <data name="Current folder" xml:space="preserve"><value>Текущая папка</value></data>
+  <data name="Entire vault" xml:space="preserve"><value>Всё хранилище</value></data>
+  <data name="Choose what to export" xml:space="preserve"><value>Что экспортировать</value></data>
+  <data name="Export notes" xml:space="preserve"><value>Экспорт заметок</value></data>
+  <data name="Choose export format" xml:space="preserve"><value>Выберите формат экспорта</value></data>
+  <data name="No notes selected for export." xml:space="preserve"><value>Нет заметок для экспорта.</value></data>
+  <data name="A note cannot be moved across a protected-folder boundary." xml:space="preserve"><value>Нельзя перемещать заметку через границу защищённой папки.</value></data>
+  <data name="Indexing notes..." xml:space="preserve"><value>Индексация заметок...</value></data>
+  <data name="Could not index the notes." xml:space="preserve"><value>Не удалось проиндексировать заметки.</value></data>
+  <data name="Could not lock sensitive memory; encryption was not completed." xml:space="preserve"><value>Не удалось заблокировать чувствительную память; шифрование не выполнено.</value></data>
+  <data name="Saved %1" xml:space="preserve"><value>Сохранено: %1</value></data>
+  <data name="%1 notes · %2 files · %3" xml:space="preserve"><value>%1 заметок · %2 файлов · %3</value></data>
+  <data name="PREVIEW" xml:space="preserve"><value>ПРЕДПРОСМОТР</value></data>
+  <data name="Start writing in Markdown..." xml:space="preserve"><value>Начните писать в Markdown...</value></data>
+  <data name="Rename" xml:space="preserve"><value>Переименовать</value></data>
+  <data name="Move to trash" xml:space="preserve"><value>В корзину</value></data>
+  <data name="Markdown · UTF-8" xml:space="preserve"><value>Markdown · UTF-8</value></data>
+  <data name="Ready" xml:space="preserve"><value>Готово</value></data>
+  <data name="Select a note" xml:space="preserve"><value>Выберите заметку</value></data>
+  <data name="No note open" xml:space="preserve"><value>Заметка не выбрана</value></data>
+  <data name="Unsaved" xml:space="preserve"><value>Не сохранено</value></data>
+  <data name="Unsaved changes" xml:space="preserve"><value>Несохранённые изменения</value></data>
+  <data name="Save changes?" xml:space="preserve"><value>Сохранить изменения?</value></data>
+  <data name="Discard" xml:space="preserve"><value>Не сохранять</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Note name" xml:space="preserve"><value>Название заметки</value></data>
+  <data name="Rename note" xml:space="preserve"><value>Переименовать заметку</value></data>
+  <data name="Delete note?" xml:space="preserve"><value>Удалить заметку?</value></data>
+  <data name="Move this note to the trash?" xml:space="preserve"><value>Переместить эту заметку в корзину?</value></data>
+  <data name="Delete attachment" xml:space="preserve"><value>Удалить вложение</value></data>
+  <data name="Delete this attachment permanently? Links to it in notes will stop working." xml:space="preserve"><value>Удалить вложение безвозвратно? Ссылки на него в заметках перестанут работать.</value></data>
+  <data name="Could not save the note." xml:space="preserve"><value>Не удалось сохранить заметку.</value></data>
+  <data name="Could not remove the note password." xml:space="preserve"><value>Не удалось снять пароль с заметки.</value></data>
+  <data name="Could not save settings." xml:space="preserve"><value>Не удалось сохранить настройки.</value></data>
+  <data name="Could not rename the note." xml:space="preserve"><value>Не удалось переименовать заметку.</value></data>
+  <data name="Could not move the note to the trash." xml:space="preserve"><value>Не удалось переместить заметку в корзину.</value></data>
+  <data name="Could not delete the attachment." xml:space="preserve"><value>Не удалось удалить вложение.</value></data>
+  <data name="Could not delete the note permanently." xml:space="preserve"><value>Не удалось удалить заметку навсегда.</value></data>
+  <data name="The folder could not be opened." xml:space="preserve"><value>Не удалось открыть заметку.</value></data>
+  <data name="The note name is invalid." xml:space="preserve"><value>Недопустимое название заметки.</value></data>
+  <data name="A note with that name already exists." xml:space="preserve"><value>Заметка с таким названием уже существует.</value></data>
+  <data name="Could not move the note." xml:space="preserve"><value>Не удалось переместить заметку.</value></data>
+  <data name="A note with that name already exists in the destination folder." xml:space="preserve"><value>В папке назначения уже есть заметка с таким названием.</value></data>
+  <data name="Delete template?" xml:space="preserve"><value>Удалить шаблон?</value></data>
+  <data name="Exporting notes..." xml:space="preserve"><value>Экспорт заметок...</value></data>
+  <data name="Export complete" xml:space="preserve"><value>Экспорт завершён</value></data>
+  <data name="No notes in trash" xml:space="preserve"><value>Корзина пуста</value></data>
+  <data name="Restore" xml:space="preserve"><value>Восстановить</value></data>
+  <data name="Delete permanently" xml:space="preserve"><value>Удалить навсегда</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="Restore this note?" xml:space="preserve"><value>Восстановить эту заметку?</value></data>
+  <data name="Delete this note permanently?" xml:space="preserve"><value>Удалить эту заметку навсегда?</value></data>
+  <data name="A note already exists at that location." xml:space="preserve"><value>В этом месте уже есть заметка.</value></data>
+  <data name="Could not restore the note." xml:space="preserve"><value>Не удалось восстановить заметку.</value></data>
+  <data name="Open notes folder" xml:space="preserve"><value>Открыть папку заметок</value></data>
+  <data name="Choose notes location" xml:space="preserve"><value>Выберите папку для заметок</value></data>
+  <data name="Could not copy notes from the previous default folder." xml:space="preserve"><value>Не удалось скопировать заметки из прежней папки по умолчанию.</value></data>
+  <data name="Continue" xml:space="preserve"><value>Продолжить</value></data>
+  <data name="Light / dark theme" xml:space="preserve"><value>Светлая / тёмная тема</value></data>
+  <data name="Minimize" xml:space="preserve"><value>Свернуть</value></data>
+  <data name="Maximize" xml:space="preserve"><value>Развернуть</value></data>
+  <data name="Strikethrough" xml:space="preserve"><value>Зачёркнутый текст</value></data>
+  <data name="Highlight" xml:space="preserve"><value>Выделить маркером</value></data>
+  <data name="Image or GIF" xml:space="preserve"><value>Картинка или GIF</value></data>
+  <data name="MEDIA" xml:space="preserve"><value>МЕДИА</value></data>
+  <data name="Image" xml:space="preserve"><value>Изображение</value></data>
+  <data name="Image, GIF, audio or video — inserted at the cursor" xml:space="preserve"><value>Картинка, GIF, аудио или видео — вставляется в место курсора</value></data>
+  <data name="Note typography theme" xml:space="preserve"><value>Оформление заметки</value></data>
+  <data name="No notes yet" xml:space="preserve"><value>Заметок пока нет</value></data>
+  <data name="Nothing found" xml:space="preserve"><value>Ничего не найдено</value></data>
+  <data name="Create a note or start typing in the editor" xml:space="preserve"><value>Создайте заметку или начните печатать в редакторе</value></data>
+  <data name="Try another search or clear the filters" xml:space="preserve"><value>Измените запрос или сбросьте фильтры</value></data>
+  <data name="Light theme" xml:space="preserve"><value>Светлая тема</value></data>
+  <data name="Dark theme" xml:space="preserve"><value>Тёмная тема</value></data>
+  <data name="Version history" xml:space="preserve"><value>История версий</value></data>
+  <data name="Settings" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Default" xml:space="preserve"><value>Системная</value></data>
+  <data name="Restore tabs" xml:space="preserve"><value>Восстанавливать вкладки при запуске</value></data>
+  <data name="Choose a folder with notes" xml:space="preserve"><value>Выберите папку с заметками</value></data>
+  <data name="Imported %1 notes, %2 attachments" xml:space="preserve"><value>Импортировано заметок: %1, вложений: %2</value></data>
+  <data name="Restore this version" xml:space="preserve"><value>Восстановить эту версию</value></data>
+  <data name="No saved versions" xml:space="preserve"><value>Сохранённых версий нет</value></data>
+  <data name="Version" xml:space="preserve"><value>Версия</value></data>
+  <data name="bytes" xml:space="preserve"><value>байт</value></data>
+  <data name="Restored" xml:space="preserve"><value>Восстановлено</value></data>
+  <data name="External changes" xml:space="preserve"><value>Внешние изменения</value></data>
+  <data name="The file was removed outside the application." xml:space="preserve"><value>Файл был удалён вне приложения.</value></data>
+  <data name="The file was changed outside the application." xml:space="preserve"><value>Файл был изменён вне приложения.</value></data>
+  <data name="Reload" xml:space="preserve"><value>Перезагрузить</value></data>
+  <data name="Overwrite" xml:space="preserve"><value>Перезаписать</value></data>
+  <data name="Save a copy nearby" xml:space="preserve"><value>Сохранить копию рядом</value></data>
+  <data name="General" xml:space="preserve"><value>Общие</value></data>
+  <data name="Security" xml:space="preserve"><value>Безопасность</value></data>
+  <data name="Storage" xml:space="preserve"><value>Хранилище</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Оформление</value></data>
+  <data name="Font size" xml:space="preserve"><value>Размер шрифта</value></data>
+  <data name="Auto-lock" xml:space="preserve"><value>Автоблокировка</value></data>
+  <data name="5 minutes" xml:space="preserve"><value>5 минут</value></data>
+  <data name="10 minutes" xml:space="preserve"><value>10 минут</value></data>
+  <data name="30 minutes" xml:space="preserve"><value>30 минут</value></data>
+  <data name="Lock now" xml:space="preserve"><value>Заблокировать</value></data>
+  <data name="Lock on minimize" xml:space="preserve"><value>Блокировать при сворачивании</value></data>
+  <data name="Lock when the OS is locked" xml:space="preserve"><value>Блокировать при блокировке ОС</value></data>
+  <data name="Clear clipboard on lock" xml:space="preserve"><value>Очищать буфер обмена при блокировке</value></data>
+  <data name="Vault locked" xml:space="preserve"><value>Хранилище заблокировано</value></data>
+  <data name="Unlock" xml:space="preserve"><value>Разблокировать</value></data>
+  <data name="Export vault to ZIP" xml:space="preserve"><value>Экспортировать хранилище в ZIP</value></data>
+  <data name="Decrypt notes" xml:space="preserve"><value>Расшифровать</value></data>
+  <data name="Keep .evnote/.evatt as is" xml:space="preserve"><value>Сохранить .evnote/.evatt как есть</value></data>
+  <data name="Import notes" xml:space="preserve"><value>Импорт заметок</value></data>
+  <data name="Search protected notes" xml:space="preserve"><value>Искать в защищённых заметках</value></data>
+  <data name="Build protected-note index" xml:space="preserve"><value>Построить индекс защищённых заметок</value></data>
+  <data name="Index cleared" xml:space="preserve"><value>Индекс очищен</value></data>
+  <data name="Back" xml:space="preserve"><value>Назад</value></data>
+  <data name="Forward" xml:space="preserve"><value>Вперёд</value></data>
+  <data name="Close tab" xml:space="preserve"><value>Закрыть вкладку</value></data>
+  <data name="Recent notes" xml:space="preserve"><value>Недавние заметки</value></data>
+  <data name="Insert table" xml:space="preserve"><value>Вставить таблицу</value></data>
+  <data name="Task list item" xml:space="preserve"><value>Пункт списка задач</value></data>
+  <data name="Footnote" xml:space="preserve"><value>Сноска</value></data>
+  <data name="Outline" xml:space="preserve"><value>Содержание</value></data>
+  <data name="Code block" xml:space="preserve"><value>Блок кода</value></data>
+  <data name="English" xml:space="preserve"><value>Английский</value></data>
+  <data name="Русский" xml:space="preserve"><value>Русский</value></data>
+  <data name="Language" xml:space="preserve"><value>Язык</value></data>
+  <data name="Language:en" xml:space="preserve"><value>Английский</value></data>
+  <data name="Language:ru" xml:space="preserve"><value>Русский</value></data>
+  <data name="min" xml:space="preserve"><value>м</value></data>
+  <data name="sec" xml:space="preserve"><value>с</value></data>
+  <data name="Delete block" xml:space="preserve"><value>Удалить блок</value></data>
+  <data name="Delete table" xml:space="preserve"><value>Удалить таблицу</value></data>
+  <data name="Insert video" xml:space="preserve"><value>Вставить видео</value></data>
+  <data name="Insert audio" xml:space="preserve"><value>Вставить аудио</value></data>
+  <data name="Rows" xml:space="preserve"><value>Строки</value></data>
+  <data name="Columns" xml:space="preserve"><value>Столбцы</value></data>
+  <data name="Insert" xml:space="preserve"><value>Вставить</value></data>
+  <data name="Editor structure actions are disabled: Markdown engine %1 is not supported (%2 expected)." xml:space="preserve"><value>Структурные действия редактора отключены: движок Markdown версии %1 не поддерживается (ожидается %2).</value></data>
+</root>

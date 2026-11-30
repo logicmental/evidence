@@ -6,4 +6,5 @@ public sealed record NoteItem(
 	bool IsEncrypted = false,
 	bool IsAttachment = false,
 	string TagsDisplay = "",
-	string KindDisplay = "");
+	string KindDisplay = "",
+	string DateDisplay = "");

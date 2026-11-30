@@ -25,10 +25,6 @@ jobs:
         shell: pwsh
         run: choco install innosetup --no-progress -y
 
-      - name: Install document converters
-        shell: pwsh
-        run: choco install pandoc libreoffice-fresh --no-progress -y
-
       - name: Build installer
         shell: pwsh
         run: |

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="YOUR NOTES" xml:space="preserve"><value>YOUR NOTES</value></data>
+  <data name="Search notes" xml:space="preserve"><value>Search notes</value></data>
+  <data name="Bold" xml:space="preserve"><value>Bold</value></data>
+  <data name="Italic" xml:space="preserve"><value>Italic</value></data>
+  <data name="Inline code" xml:space="preserve"><value>Inline code</value></data>
+  <data name="Markdown link" xml:space="preserve"><value>Markdown link</value></data>
+  <data name="Heading 1" xml:space="preserve"><value>Heading 1</value></data>
+  <data name="Heading 2" xml:space="preserve"><value>Heading 2</value></data>
+  <data name="List" xml:space="preserve"><value>List</value></data>
+  <data name="Quote" xml:space="preserve"><value>Quote</value></data>
+  <data name="Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="Redo" xml:space="preserve"><value>Redo</value></data>
+  <data name="App developer" xml:space="preserve"><value>App developer</value></data>
+  <data name="Select a destination folder, then drop a note here to move it" xml:space="preserve"><value>Select a destination folder, then drop a note here to move it</value></data>
+  <data name="Images" xml:space="preserve"><value>Images</value></data>
+  <data name="Audio" xml:space="preserve"><value>Audio</value></data>
+  <data name="Video" xml:space="preserve"><value>Video</value></data>
+  <data name="All files" xml:space="preserve"><value>All files</value></data>
+  <data name="All tags" xml:space="preserve"><value>All tags</value></data>
+  <data name="Notes" xml:space="preserve"><value>Notes</value></data>
+  <data name="New note" xml:space="preserve"><value>New note</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Read-only" xml:space="preserve"><value>Read-only</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Lock text editing of this note" xml:space="preserve"><value>Lock text editing of this note</value></data>
+  <data name="Editing is locked. Click to unlock." xml:space="preserve"><value>Editing is locked. Click to unlock.</value></data>
+  <data name="Copy text without Markdown markup" xml:space="preserve"><value>Copy text without Markdown markup</value></data>
+  <data name="Copied without Markdown markup" xml:space="preserve"><value>Copied without Markdown markup</value></data>
+  <data name="Copy text with Markdown markup" xml:space="preserve"><value>Copy text with Markdown markup</value></data>
+  <data name="Copied with Markdown markup" xml:space="preserve"><value>Copied with Markdown markup</value></data>
+  <data name="Unlock the note to rename it." xml:space="preserve"><value>Unlock the note to rename it.</value></data>
+  <data name="Source code and preview side by side" xml:space="preserve"><value>Source code and preview side by side</value></data>
+  <data name="Show the formatted note only" xml:space="preserve"><value>Show the formatted note only</value></data>
+  <data name="Source and preview" xml:space="preserve"><value>Source and preview</value></data>
+  <data name="Remove unused attachments" xml:space="preserve"><value>Remove unused attachments</value></data>
+  <data name="No unused attachments" xml:space="preserve"><value>No unused attachments</value></data>
+  <data name="Unlock encrypted notes before cleaning up attachments." xml:space="preserve"><value>Unlock encrypted notes before cleaning up attachments.</value></data>
+  <data name="Attachments that no note references anymore: %1" xml:space="preserve"><value>Attachments that no note references anymore: %1</value></data>
+  <data name="Delete these files permanently?" xml:space="preserve"><value>Delete these files permanently?</value></data>
+  <data name="Removed %1 unused attachments" xml:space="preserve"><value>Removed %1 unused attachments</value></data>
+  <data name="Could not copy the text." xml:space="preserve"><value>Could not copy the text.</value></data>
+  <data name="Nothing to copy" xml:space="preserve"><value>Nothing to copy</value></data>
+  <data name="Unlock the note to copy its text." xml:space="preserve"><value>Unlock the note to copy its text.</value></data>
+  <data name="Resize" xml:space="preserve"><value>Resize</value></data>
+  <data name="Auto-save" xml:space="preserve"><value>Auto-save</value></data>
+  <data name="Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Find in note" xml:space="preserve"><value>Find in note</value></data>
+  <data name="Find next" xml:space="preserve"><value>Find next</value></data>
+  <data name="No matching text" xml:space="preserve"><value>No matching text</value></data>
+  <data name="Match found" xml:space="preserve"><value>Match found</value></data>
+  <data name="Could not display the attachment." xml:space="preserve"><value>Could not display the attachment.</value></data>
+  <data name="Could not open the link." xml:space="preserve"><value>Could not open the link.</value></data>
+  <data name="Could not copy the attachment into this notes folder." xml:space="preserve"><value>Could not copy the attachment into this notes folder.</value></data>
+  <data name="Could not create the folder." xml:space="preserve"><value>Could not create the folder.</value></data>
+  <data name="Could not encrypt the note." xml:space="preserve"><value>Could not encrypt the note.</value></data>
+  <data name="Could not export the selected notes." xml:space="preserve"><value>Could not export the selected notes.</value></data>
+  <data name="Attachment" xml:space="preserve"><value>Attachment</value></data>
+  <data name="Notes location..." xml:space="preserve"><value>Notes location...</value></data>
+  <data name="Choose the default folder for your notes" xml:space="preserve"><value>Choose the default folder for your notes</value></data>
+  <data name="Trash" xml:space="preserve"><value>Trash</value></data>
+  <data name="All notes" xml:space="preserve"><value>All notes</value></data>
+  <data name="Folders" xml:space="preserve"><value>Folders</value></data>
+  <data name="Tags" xml:space="preserve"><value>Tags</value></data>
+  <data name="More" xml:space="preserve"><value>More</value></data>
+  <data name="New folder" xml:space="preserve"><value>New folder</value></data>
+  <data name="New category" xml:space="preserve"><value>New category</value></data>
+  <data name="Folder name" xml:space="preserve"><value>Folder name</value></data>
+  <data name="Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Markdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="Existing template" xml:space="preserve"><value>Existing template</value></data>
+  <data name="Template" xml:space="preserve"><value>Template</value></data>
+  <data name="Blank" xml:space="preserve"><value>Blank</value></data>
+  <data name="Open note" xml:space="preserve"><value>Open note</value></data>
+  <data name="Attach file" xml:space="preserve"><value>Attach file</value></data>
+  <data name="Templates" xml:space="preserve"><value>Templates</value></data>
+  <data name="Encrypt note" xml:space="preserve"><value>Encrypt note</value></data>
+  <data name="Remove password" xml:space="preserve"><value>Remove password</value></data>
+  <data name="Untitled" xml:space="preserve"><value>Untitled</value></data>
+  <data name="Protect folder" xml:space="preserve"><value>Protect folder</value></data>
+  <data name="Unlock folder" xml:space="preserve"><value>Unlock folder</value></data>
+  <data name="Lock folder" xml:space="preserve"><value>Lock folder</value></data>
+  <data name="Unlock the folder before creating a note." xml:space="preserve"><value>Unlock the folder before creating a note.</value></data>
+  <data name="The password is incorrect." xml:space="preserve"><value>The password is incorrect.</value></data>
+  <data name="A note in this folder uses a different password." xml:space="preserve"><value>A note in this folder uses a different password.</value></data>
+  <data name="Folder protected." xml:space="preserve"><value>Folder protected.</value></data>
+  <data name="Could not protect the folder." xml:space="preserve"><value>Could not protect the folder.</value></data>
+  <data name="Unlock note" xml:space="preserve"><value>Unlock note</value></data>
+  <data name="Lock note" xml:space="preserve"><value>Lock note</value></data>
+  <data name="Link note" xml:space="preserve"><value>Link note</value></data>
+  <data name="Link notes" xml:space="preserve"><value>Link notes</value></data>
+  <data name="Graph" xml:space="preserve"><value>Graph</value></data>
+  <data name="Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Saved automatically" xml:space="preserve"><value>Saved automatically</value></data>
+  <data name="Saved" xml:space="preserve"><value>Saved</value></data>
+  <data name="New subfolder" xml:space="preserve"><value>New subfolder</value></data>
+  <data name="Create a subfolder inside the selected folder" xml:space="preserve"><value>Create a subfolder inside the selected folder</value></data>
+  <data name="Remove from note" xml:space="preserve"><value>Remove from note</value></data>
+  <data name="Attachment removed" xml:space="preserve"><value>Attachment removed</value></data>
+  <data name="Align left" xml:space="preserve"><value>Align left</value></data>
+  <data name="Align center" xml:space="preserve"><value>Align center</value></data>
+  <data name="Align right" xml:space="preserve"><value>Align right</value></data>
+  <data name="Subfolder in" xml:space="preserve"><value>Subfolder in</value></data>
+  <data name="Insert image or GIF" xml:space="preserve"><value>Insert image or GIF</value></data>
+  <data name="All folders" xml:space="preserve"><value>All folders</value></data>
+  <data name="Tags, separated by commas" xml:space="preserve"><value>Tags, separated by commas</value></data>
+  <data name="No backlinks" xml:space="preserve"><value>No backlinks</value></data>
+  <data name="Choose a note to link" xml:space="preserve"><value>Choose a note to link</value></data>
+  <data name="Enter a valid template name." xml:space="preserve"><value>Enter a valid template name.</value></data>
+  <data name="Password" xml:space="preserve"><value>Password</value></data>
+  <data name="Confirm password" xml:space="preserve"><value>Confirm password</value></data>
+  <data name="Passwords do not match." xml:space="preserve"><value>Passwords do not match.</value></data>
+  <data name="The password cannot be empty." xml:space="preserve"><value>The password cannot be empty.</value></data>
+  <data name="The password is incorrect or the note is damaged." xml:space="preserve"><value>The password is incorrect or the note is damaged.</value></data>
+  <data name="No linked notes yet" xml:space="preserve"><value>No linked notes yet</value></data>
+  <data name="Current note" xml:space="preserve"><value>Current note</value></data>
+  <data name="Selected notes" xml:space="preserve"><value>Selected notes</value></data>
+  <data name="Current folder" xml:space="preserve"><value>Current folder</value></data>
+  <data name="Entire vault" xml:space="preserve"><value>Entire vault</value></data>
+  <data name="Choose what to export" xml:space="preserve"><value>Choose what to export</value></data>
+  <data name="Export notes" xml:space="preserve"><value>Export notes</value></data>
+  <data name="Choose export format" xml:space="preserve"><value>Choose export format</value></data>
+  <data name="No notes selected for export." xml:space="preserve"><value>No notes selected for export.</value></data>
+  <data name="A note cannot be moved across a protected-folder boundary." xml:space="preserve"><value>A note cannot be moved across a protected-folder boundary.</value></data>
+  <data name="Indexing notes..." xml:space="preserve"><value>Indexing notes...</value></data>
+  <data name="Could not index the notes." xml:space="preserve"><value>Could not index the notes.</value></data>
+  <data name="Could not lock sensitive memory; encryption was not completed." xml:space="preserve"><value>Could not lock sensitive memory; encryption was not completed.</value></data>
+  <data name="Saved %1" xml:space="preserve"><value>Saved %1</value></data>
+  <data name="%1 notes · %2 files · %3" xml:space="preserve"><value>%1 notes · %2 files · %3</value></data>
+  <data name="PREVIEW" xml:space="preserve"><value>PREVIEW</value></data>
+  <data name="Start writing in Markdown..." xml:space="preserve"><value>Start writing in Markdown...</value></data>
+  <data name="Rename" xml:space="preserve"><value>Rename</value></data>
+  <data name="Move to trash" xml:space="preserve"><value>Move to trash</value></data>
+  <data name="Markdown · UTF-8" xml:space="preserve"><value>Markdown · UTF-8</value></data>
+  <data name="Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="Select a note" xml:space="preserve"><value>Select a note</value></data>
+  <data name="No note open" xml:space="preserve"><value>No note open</value></data>
+  <data name="Unsaved" xml:space="preserve"><value>Unsaved</value></data>
+  <data name="Unsaved changes" xml:space="preserve"><value>Unsaved changes</value></data>
+  <data name="Save changes?" xml:space="preserve"><value>Save changes?</value></data>
+  <data name="Discard" xml:space="preserve"><value>Discard</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Note name" xml:space="preserve"><value>Note name</value></data>
+  <data name="Rename note" xml:space="preserve"><value>Rename note</value></data>
+  <data name="Delete note?" xml:space="preserve"><value>Delete note?</value></data>
+  <data name="Move this note to the trash?" xml:space="preserve"><value>Move this note to the trash?</value></data>
+  <data name="Delete attachment" xml:space="preserve"><value>Delete attachment</value></data>
+  <data name="Delete this attachment permanently? Links to it in notes will stop working." xml:space="preserve"><value>Delete this attachment permanently? Links to it in notes will stop working.</value></data>
+  <data name="Could not save the note." xml:space="preserve"><value>Could not save the note.</value></data>
+  <data name="Could not remove the note password." xml:space="preserve"><value>Could not remove the note password.</value></data>
+  <data name="Could not save settings." xml:space="preserve"><value>Could not save settings.</value></data>
+  <data name="Could not rename the note." xml:space="preserve"><value>Could not rename the note.</value></data>
+  <data name="Could not move the note to the trash." xml:space="preserve"><value>Could not move the note to the trash.</value></data>
+  <data name="Could not delete the attachment." xml:space="preserve"><value>Could not delete the attachment.</value></data>
+  <data name="Could not delete the note permanently." xml:space="preserve"><value>Could not delete the note permanently.</value></data>
+  <data name="The folder could not be opened." xml:space="preserve"><value>The folder could not be opened.</value></data>
+  <data name="The note name is invalid." xml:space="preserve"><value>The note name is invalid.</value></data>
+  <data name="A note with that name already exists." xml:space="preserve"><value>A note with that name already exists.</value></data>
+  <data name="Could not move the note." xml:space="preserve"><value>Could not move the note.</value></data>
+  <data name="A note with that name already exists in the destination folder." xml:space="preserve"><value>A note with that name already exists in the destination folder.</value></data>
+  <data name="Delete template?" xml:space="preserve"><value>Delete template?</value></data>
+  <data name="Exporting notes..." xml:space="preserve"><value>Exporting notes...</value></data>
+  <data name="Export complete" xml:space="preserve"><value>Export complete</value></data>
+  <data name="No notes in trash" xml:space="preserve"><value>No notes in trash</value></data>
+  <data name="Restore" xml:space="preserve"><value>Restore</value></data>
+  <data name="Delete permanently" xml:space="preserve"><value>Delete permanently</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Restore this note?" xml:space="preserve"><value>Restore this note?</value></data>
+  <data name="Delete this note permanently?" xml:space="preserve"><value>Delete this note permanently?</value></data>
+  <data name="A note already exists at that location." xml:space="preserve"><value>A note already exists at that location.</value></data>
+  <data name="Could not restore the note." xml:space="preserve"><value>Could not restore the note.</value></data>
+  <data name="Open notes folder" xml:space="preserve"><value>Open notes folder</value></data>
+  <data name="Choose notes location" xml:space="preserve"><value>Choose notes location</value></data>
+  <data name="Could not copy notes from the previous default folder." xml:space="preserve"><value>Could not copy notes from the previous default folder.</value></data>
+  <data name="Continue" xml:space="preserve"><value>Continue</value></data>
+  <data name="Light / dark theme" xml:space="preserve"><value>Light / dark theme</value></data>
+  <data name="Minimize" xml:space="preserve"><value>Minimize</value></data>
+  <data name="Maximize" xml:space="preserve"><value>Maximize</value></data>
+  <data name="Strikethrough" xml:space="preserve"><value>Strikethrough</value></data>
+  <data name="Highlight" xml:space="preserve"><value>Highlight</value></data>
+  <data name="Image or GIF" xml:space="preserve"><value>Image or GIF</value></data>
+  <data name="MEDIA" xml:space="preserve"><value>MEDIA</value></data>
+  <data name="Image" xml:space="preserve"><value>Image</value></data>
+  <data name="Image, GIF, audio or video — inserted at the cursor" xml:space="preserve"><value>Image, GIF, audio or video — inserted at the cursor</value></data>
+  <data name="Note typography theme" xml:space="preserve"><value>Note typography theme</value></data>
+  <data name="No notes yet" xml:space="preserve"><value>No notes yet</value></data>
+  <data name="Nothing found" xml:space="preserve"><value>Nothing found</value></data>
+  <data name="Create a note or start typing in the editor" xml:space="preserve"><value>Create a note or start typing in the editor</value></data>
+  <data name="Try another search or clear the filters" xml:space="preserve"><value>Try another search or clear the filters</value></data>
+  <data name="Light theme" xml:space="preserve"><value>Light theme</value></data>
+  <data name="Dark theme" xml:space="preserve"><value>Dark theme</value></data>
+  <data name="Version history" xml:space="preserve"><value>Version history</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Restore tabs" xml:space="preserve"><value>Restore tabs</value></data>
+  <data name="Choose a folder with notes" xml:space="preserve"><value>Choose a folder with notes</value></data>
+  <data name="Imported %1 notes, %2 attachments" xml:space="preserve"><value>Imported %1 notes, %2 attachments</value></data>
+  <data name="Restore this version" xml:space="preserve"><value>Restore this version</value></data>
+  <data name="No saved versions" xml:space="preserve"><value>No saved versions</value></data>
+  <data name="Version" xml:space="preserve"><value>Version</value></data>
+  <data name="bytes" xml:space="preserve"><value>bytes</value></data>
+  <data name="Restored" xml:space="preserve"><value>Restored</value></data>
+  <data name="External changes" xml:space="preserve"><value>External changes</value></data>
+  <data name="The file was removed outside the application." xml:space="preserve"><value>The file was removed outside the application.</value></data>
+  <data name="The file was changed outside the application." xml:space="preserve"><value>The file was changed outside the application.</value></data>
+  <data name="Reload" xml:space="preserve"><value>Reload</value></data>
+  <data name="Overwrite" xml:space="preserve"><value>Overwrite</value></data>
+  <data name="Save a copy nearby" xml:space="preserve"><value>Save a copy nearby</value></data>
+  <data name="General" xml:space="preserve"><value>General</value></data>
+  <data name="Security" xml:space="preserve"><value>Security</value></data>
+  <data name="Storage" xml:space="preserve"><value>Storage</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Font size" xml:space="preserve"><value>Font size</value></data>
+  <data name="Auto-lock" xml:space="preserve"><value>Auto-lock</value></data>
+  <data name="5 minutes" xml:space="preserve"><value>5 minutes</value></data>
+  <data name="10 minutes" xml:space="preserve"><value>10 minutes</value></data>
+  <data name="30 minutes" xml:space="preserve"><value>30 minutes</value></data>
+  <data name="Lock now" xml:space="preserve"><value>Lock now</value></data>
+  <data name="Lock on minimize" xml:space="preserve"><value>Lock on minimize</value></data>
+  <data name="Lock when the OS is locked" xml:space="preserve"><value>Lock when the OS is locked</value></data>
+  <data name="Clear clipboard on lock" xml:space="preserve"><value>Clear clipboard on lock</value></data>
+  <data name="Vault locked" xml:space="preserve"><value>Vault locked</value></data>
+  <data name="Unlock" xml:space="preserve"><value>Unlock</value></data>
+  <data name="Export vault to ZIP" xml:space="preserve"><value>Export vault to ZIP</value></data>
+  <data name="Decrypt notes" xml:space="preserve"><value>Decrypt notes</value></data>
+  <data name="Keep .evnote/.evatt as is" xml:space="preserve"><value>Keep .evnote/.evatt as is</value></data>
+  <data name="Import notes" xml:space="preserve"><value>Import notes</value></data>
+  <data name="Search protected notes" xml:space="preserve"><value>Search protected notes</value></data>
+  <data name="Build protected-note index" xml:space="preserve"><value>Build protected-note index</value></data>
+  <data name="Index cleared" xml:space="preserve"><value>Index cleared</value></data>
+  <data name="Back" xml:space="preserve"><value>Back</value></data>
+  <data name="Forward" xml:space="preserve"><value>Forward</value></data>
+  <data name="Close tab" xml:space="preserve"><value>Close tab</value></data>
+  <data name="Recent notes" xml:space="preserve"><value>Recent notes</value></data>
+  <data name="Insert table" xml:space="preserve"><value>Insert table</value></data>
+  <data name="Task list item" xml:space="preserve"><value>Task list item</value></data>
+  <data name="Footnote" xml:space="preserve"><value>Footnote</value></data>
+  <data name="Outline" xml:space="preserve"><value>Outline</value></data>
+  <data name="Code block" xml:space="preserve"><value>Code block</value></data>
+  <data name="English" xml:space="preserve"><value>English</value></data>
+  <data name="Русский" xml:space="preserve"><value>Русский</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Language:en" xml:space="preserve"><value>English</value></data>
+  <data name="Language:ru" xml:space="preserve"><value>Русский</value></data>
+  <data name="min" xml:space="preserve"><value>m</value></data>
+  <data name="sec" xml:space="preserve"><value>s</value></data>
+  <data name="Delete block" xml:space="preserve"><value>Delete block</value></data>
+  <data name="Delete table" xml:space="preserve"><value>Delete table</value></data>
+  <data name="Insert video" xml:space="preserve"><value>Insert video</value></data>
+  <data name="Insert audio" xml:space="preserve"><value>Insert audio</value></data>
+  <data name="Rows" xml:space="preserve"><value>Rows</value></data>
+  <data name="Columns" xml:space="preserve"><value>Columns</value></data>
+  <data name="Insert" xml:space="preserve"><value>Insert</value></data>
+  <data name="Editor structure actions are disabled: Markdown engine %1 is not supported (%2 expected)." xml:space="preserve"><value>Editor structure actions are disabled: Markdown engine %1 is not supported (%2 expected).</value></data>
+</root>

@@ -39,53 +39,19 @@ if (-not (Test-Path $appExe)) {
     throw "Application payload is missing: $appExe"
 }
 
-$pandocCandidates = @()
-if (-not [string]::IsNullOrWhiteSpace($env:PANDOC_EXE)) {
-    $pandocCandidates += $env:PANDOC_EXE
-}
-if (-not [string]::IsNullOrWhiteSpace($env:ProgramFiles)) {
-    $pandocCandidates += Join-Path $env:ProgramFiles "Pandoc\pandoc.exe"
-}
-if (-not [string]::IsNullOrWhiteSpace($env:ChocolateyInstall)) {
-    $pandocCandidates += Join-Path $env:ChocolateyInstall "lib\pandoc\tools\pandoc.exe"
-}
-$pandocExe = $pandocCandidates | Where-Object { Test-Path $_ } | Select-Object -First 1
-if (-not $pandocExe) {
-    throw "Pandoc was not found. Install Pandoc or set PANDOC_EXE to pandoc.exe."
+
+
+$libVlcDirectory = Join-Path $payloadDir "libvlc"
+if (-not (Test-Path $libVlcDirectory)) {
+    throw "The embedded media engine (libvlc) was not published: $libVlcDirectory"
 }
 
-$libreOfficeCandidates = @()
-if (-not [string]::IsNullOrWhiteSpace($env:LIBREOFFICE_ROOT)) {
-    $libreOfficeCandidates += $env:LIBREOFFICE_ROOT
-}
-if (-not [string]::IsNullOrWhiteSpace($env:ProgramFiles)) {
-    $libreOfficeCandidates += Join-Path $env:ProgramFiles "LibreOffice"
-}
-if (-not [string]::IsNullOrWhiteSpace(${env:ProgramFiles(x86)})) {
-    $libreOfficeCandidates += Join-Path ${env:ProgramFiles(x86)} "LibreOffice"
-}
-if (-not [string]::IsNullOrWhiteSpace($env:ChocolateyInstall)) {
-    $libreOfficeCandidates += Join-Path $env:ChocolateyInstall "lib\libreoffice-fresh\tools\LibreOffice"
-}
-$libreOfficeRoot = $libreOfficeCandidates |
-    Where-Object { Test-Path (Join-Path $_ "program\soffice.exe") } |
-    Select-Object -First 1
-if (-not $libreOfficeRoot) {
-    $sofficeCommand = Get-Command "soffice.exe" -ErrorAction SilentlyContinue
-    if ($sofficeCommand -and (Test-Path $sofficeCommand.Source)) {
-        $libreOfficeRoot = Split-Path (Split-Path $sofficeCommand.Source -Parent) -Parent
+foreach ($unusedArchitecture in @("win-x86", "win-arm64")) {
+    $unusedPath = Join-Path $libVlcDirectory $unusedArchitecture
+    if (Test-Path $unusedPath) {
+        Remove-Item -LiteralPath $unusedPath -Recurse -Force
     }
 }
-if (-not $libreOfficeRoot -or -not (Test-Path (Join-Path $libreOfficeRoot "program\soffice.exe"))) {
-    throw "LibreOffice was not found. Install LibreOffice or set LIBREOFFICE_ROOT."
-}
-
-$toolsDir = Join-Path $payloadDir "tools"
-$bundledLibreOffice = Join-Path $toolsDir "LibreOffice"
-New-Item -ItemType Directory -Force -Path $toolsDir | Out-Null
-Copy-Item $pandocExe (Join-Path $toolsDir "pandoc.exe") -Force
-New-Item -ItemType Directory -Force -Path $bundledLibreOffice | Out-Null
-Copy-Item (Join-Path $libreOfficeRoot "*") $bundledLibreOffice -Recurse -Force
 
 $setupProjectPath = Join-Path $PSScriptRoot "Evidence.Setup\Evidence.Setup.csproj"
 if (-not (Test-Path $setupProjectPath)) {
@@ -124,4 +90,4 @@ finally {
     }
 }
 
-Write-Host "Avalonia installer created: $installerPath"
+Write-Host "Avalonia installer created: $installerPath

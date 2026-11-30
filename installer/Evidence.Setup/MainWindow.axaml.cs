@@ -130,6 +130,8 @@ public partial class MainWindow : Window
         SetBusy(true);
         SetStatus(_language == "ru" ? "Подготовка установки..." : "Preparing installation...", false);
         string? temporaryDirectory = null;
+        string? installerLogPath = null;
+        string? launcherLogPath = null;
         try
         {
             await using var coreInstaller = Assembly.GetExecutingAssembly()
@@ -140,12 +142,21 @@ public partial class MainWindow : Window
 
             temporaryDirectory = Path.Combine(Path.GetTempPath(), "evidence-setup-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(temporaryDirectory);
+            var logDirectory = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "evidence", "logs");
+            Directory.CreateDirectory(logDirectory);
+            var logId = $"{DateTime.UtcNow:yyyyMMdd-HHmmss}-{Guid.NewGuid():N}";
+            installerLogPath = Path.Combine(logDirectory, $"install-{logId}.log");
+            launcherLogPath = Path.Combine(logDirectory, $"launcher-{logId}.log");
+            File.WriteAllText(launcherLogPath,
+                $"Installer started at {DateTime.UtcNow:O}{Environment.NewLine}");
+
             var coreInstallerPath = Path.Combine(temporaryDirectory, "evidence-install-core.exe");
             await using (var output = new FileStream(coreInstallerPath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
                 await coreInstaller.CopyToAsync(output);
 
             SetStatus(_language == "ru" ? "Устанавливаем evidence..." : "Installing evidence...", false);
-            var logPath = Path.Combine(temporaryDirectory, "install.log");
             var startInfo = new ProcessStartInfo
             {
                 FileName = coreInstallerPath,
@@ -156,35 +167,49 @@ public partial class MainWindow : Window
             startInfo.ArgumentList.Add("/VERYSILENT");
             startInfo.ArgumentList.Add("/SUPPRESSMSGBOXES");
             startInfo.ArgumentList.Add("/NORESTART");
-            startInfo.ArgumentList.Add("/LOG=" + logPath);
+            startInfo.ArgumentList.Add("/LOG=" + installerLogPath);
             startInfo.ArgumentList.Add("/DIR=" + _installDirectory);
             startInfo.ArgumentList.Add("/LANG=" + (_language == "ru" ? "russian" : "english"));
             if (DesktopShortcutCheckBox.IsChecked == true)
                 startInfo.ArgumentList.Add("/TASKS=desktopicon");
 
+            File.AppendAllText(launcherLogPath,
+                $"Starting Inno Setup for {_installDirectory}{Environment.NewLine}");
             using var process = Process.Start(startInfo)
                 ?? throw new InvalidOperationException("The installation process could not be started.");
             await process.WaitForExitAsync();
+            File.AppendAllText(launcherLogPath,
+                $"Inno Setup exited with code {process.ExitCode} at {DateTime.UtcNow:O}{Environment.NewLine}");
+            if (!File.Exists(installerLogPath))
+                File.WriteAllText(installerLogPath,
+                    $"Inno Setup did not create its requested log. Exit code: {process.ExitCode}.{Environment.NewLine}");
+
             if (process.ExitCode != 0)
             {
                 var failure = _language == "ru"
                     ? $"Установка завершилась с ошибкой (код {process.ExitCode})."
                     : $"Installation failed with exit code {process.ExitCode}.";
-                if (File.Exists(logPath))
-                    failure += Environment.NewLine + string.Join(Environment.NewLine, File.ReadLines(logPath).TakeLast(8));
+                failure += Environment.NewLine +
+                           string.Join(Environment.NewLine, File.ReadLines(installerLogPath).TakeLast(8));
+                failure += Environment.NewLine + (_language == "ru"
+                    ? $"Полный лог Inno Setup: {installerLogPath}{Environment.NewLine}Лог оболочки: {launcherLogPath}"
+                    : $"Full Inno Setup log: {installerLogPath}{Environment.NewLine}Launcher log: {launcherLogPath}");
                 SetStatus(failure, true);
                 return;
             }
 
+            var bootstrapLanguageError = WriteBootstrapLanguage();
             var vaultMetadataError = WriteVaultPathMetadata();
+            var startupSettingsError = string.Join(Environment.NewLine,
+                new[] { bootstrapLanguageError, vaultMetadataError }.Where(error => error is not null));
             _installed = true;
             ApplyLanguage();
-            if (vaultMetadataError is null)
+            if (startupSettingsError.Length == 0)
                 SetStatus(_language == "ru" ? "Установка завершена." : "Installation is complete.", false, true);
             else
                 SetStatus(_language == "ru"
-                    ? $"Установка завершена, но данные хранилища не обновлены: {vaultMetadataError}"
-                    : $"Installation completed, but vault metadata could not be updated: {vaultMetadataError}",
+                    ? $"Установка завершена, но не все начальные параметры сохранены: {startupSettingsError}"
+                    : $"Installation completed, but not all startup settings were saved: {startupSettingsError}",
                     true);
             if (LaunchWhenFinishedCheckBox.IsChecked == true)
                 LaunchApplication();
@@ -192,7 +217,21 @@ public partial class MainWindow : Window
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or
                                            InvalidOperationException or Win32Exception or ArgumentException)
         {
-            SetStatus(exception.Message, true);
+            var message = exception.Message;
+            if (launcherLogPath is not null)
+            {
+                try
+                {
+                    File.AppendAllText(launcherLogPath,
+                        $"Installer launcher failed: {exception}{Environment.NewLine}");
+                    message += Environment.NewLine + $"Launcher log: {launcherLogPath}";
+                }
+                catch (Exception logException) when (logException is IOException or UnauthorizedAccessException)
+                {
+                    message += Environment.NewLine + $"Could not write launcher log: {logException.Message}";
+                }
+            }
+            SetStatus(message, true);
         }
         finally
         {
@@ -232,6 +271,22 @@ public partial class MainWindow : Window
                                            Win32Exception or InvalidOperationException)
         {
             SetStatus(exception.Message, true);
+        }
+    }
+
+    private string? WriteBootstrapLanguage()
+    {
+        var path = Path.Combine(_installDirectory, "initial-language.ini");
+        try
+        {
+            File.WriteAllText(path,
+                $"[General]{Environment.NewLine}language={_language}{Environment.NewLine}",
+                new UTF8Encoding(false));
+            return null;
+        }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+        {
+            return exception.Message;
         }
     }
 

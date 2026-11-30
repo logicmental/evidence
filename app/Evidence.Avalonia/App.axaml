@@ -1,102 +1,830 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Evidence"
              xmlns:suki="https://github.com/kikipoulet/SukiUI"
+             xmlns:codewf="https://codewf.com"
+             xmlns:md="using:CodeWF.Avalonia.Markdown.Controls"
              x:Class="Evidence.App"
-             RequestedThemeVariant="Light">
+             RequestedThemeVariant="Default">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="AppBackgroundBrush" Color="#F4F4F5" />
+                    <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#F5F5F6" />
+                    <SolidColorBrush x:Key="SidebarBrush" Color="#EFEFF1" />
+                    <SolidColorBrush x:Key="HairlineBrush" Color="#E4E4E7" />
+                    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#1C1C1E" />
+                    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#6B6B71" />
+                    <SolidColorBrush x:Key="TextTertiaryBrush" Color="#9A9AA1" />
+                    <SolidColorBrush x:Key="AccentBrush" Color="#0A84FF" />
+                    <SolidColorBrush x:Key="AccentHoverBrush" Color="#3395FF" />
+                    <SolidColorBrush x:Key="AccentPressedBrush" Color="#0069D9" />
+                    <SolidColorBrush x:Key="AccentSoftBrush" Color="#EAF3FF" />
+                    <SolidColorBrush x:Key="AccentTextBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="SelectionBrush" Color="#E7E7EA" />
+                    <SolidColorBrush x:Key="HoverBrush" Color="#EAEAEC" />
+                    <SolidColorBrush x:Key="PressedBrush" Color="#E0E0E3" />
+                    <SolidColorBrush x:Key="DangerBrush" Color="#E5484D" />
+                    <SolidColorBrush x:Key="DangerSoftBrush" Color="#FDECEC" />
+                    <SolidColorBrush x:Key="DangerBorderBrush" Color="#F3C6C7" />
+                    <SolidColorBrush x:Key="SuccessBrush" Color="#2E7D4F" />
+                    <SolidColorBrush x:Key="WarningBrush" Color="#B3690B" />
+                    <SolidColorBrush x:Key="TagBrush" Color="#2F6BFF" />
+                    <SolidColorBrush x:Key="BadgeBrush" Color="#ECECEF" />
+                    <SolidColorBrush x:Key="OverlayBrush" Color="#33000000" />
+                    <SolidColorBrush x:Key="TooltipBackgroundBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TooltipForegroundBrush" Color="#111114" />
+                    <SolidColorBrush x:Key="TooltipBorderBrush" Color="#E1E1DC" />
+                    
+                    <SolidColorBrush x:Key="CodeWFMarkdownEditorCurrentLineBackgroundBrush" Color="#00000000" />
+                    <SolidColorBrush x:Key="CodeWFMarkdownEditorCodeBackgroundBrush" Color="#00000000" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="AppBackgroundBrush" Color="#131315" />
+                    <SolidColorBrush x:Key="SurfaceBrush" Color="#1B1B1D" />
+                    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#212124" />
+                    <SolidColorBrush x:Key="SidebarBrush" Color="#171719" />
+                    <SolidColorBrush x:Key="HairlineBrush" Color="#2D2D31" />
+                    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F3F3F1" />
+                    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#A9A9AE" />
+                    <SolidColorBrush x:Key="TextTertiaryBrush" Color="#7E7E84" />
+                    <SolidColorBrush x:Key="AccentBrush" Color="#4C9DFF" />
+                    <SolidColorBrush x:Key="AccentHoverBrush" Color="#66ADFF" />
+                    <SolidColorBrush x:Key="AccentPressedBrush" Color="#2E7FE0" />
+                    <SolidColorBrush x:Key="AccentSoftBrush" Color="#1B2C42" />
+                    <SolidColorBrush x:Key="AccentTextBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="SelectionBrush" Color="#2A2A2F" />
+                    <SolidColorBrush x:Key="HoverBrush" Color="#242428" />
+                    <SolidColorBrush x:Key="PressedBrush" Color="#2C2C31" />
+                    <SolidColorBrush x:Key="DangerBrush" Color="#FF6B6B" />
+                    <SolidColorBrush x:Key="DangerSoftBrush" Color="#35201F" />
+                    <SolidColorBrush x:Key="DangerBorderBrush" Color="#4D2B2A" />
+                    <SolidColorBrush x:Key="SuccessBrush" Color="#5BCB7F" />
+                    <SolidColorBrush x:Key="WarningBrush" Color="#E0A458" />
+                    <SolidColorBrush x:Key="TagBrush" Color="#8FB0FF" />
+                    <SolidColorBrush x:Key="BadgeBrush" Color="#27272A" />
+                    <SolidColorBrush x:Key="OverlayBrush" Color="#66000000" />
+                    <SolidColorBrush x:Key="TooltipBackgroundBrush" Color="#2A2A2D" />
+                    <SolidColorBrush x:Key="TooltipForegroundBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TooltipBorderBrush" Color="#3A3A40" />
+                    
+                    <SolidColorBrush x:Key="CodeWFMarkdownEditorCurrentLineBackgroundBrush" Color="#00000000" />
+                    <SolidColorBrush x:Key="CodeWFMarkdownEditorCodeBackgroundBrush" Color="#00000000" />
+                    <SolidColorBrush x:Key="CodeWFMarkdownEditorQuoteBrush" Color="#A9A9AE" />
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+
     <Application.Styles>
         <suki:SukiTheme Locale="en-US" ThemeColor="Blue" />
+        
+        <codewf:MarkdownFullThemes />
+
+        
+        <Style Selector="md|MarkdownViewer">
+            <Setter Property="QuoteBackgroundBrush" Value="Transparent" />
+        </Style>
+
+        
+        <Style Selector="suki|SukiWindow suki|SukiBackground">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+
         <Style Selector="Window">
-            <Setter Property="Background" Value="#F5F5F7" />
-            <Setter Property="Foreground" Value="#1D1D1F" />
+            <Setter Property="Background" Value="{DynamicResource AppBackgroundBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="FontSize" Value="13" />
         </Style>
-        <Style Selector="Button">
-            <Setter Property="Background" Value="#FFFFFF" />
-            <Setter Property="Foreground" Value="#1D1D1F" />
-            <Setter Property="BorderBrush" Value="#D8D8DE" />
-            <Setter Property="BorderThickness" Value="1" />
-            <Setter Property="CornerRadius" Value="9" />
-            <Setter Property="Padding" Value="12,7" />
-            <Setter Property="FontSize" Value="12" />
-            <Setter Property="Transitions">
-                <Transitions>
-                    <BrushTransition Property="Background" Duration="0:0:0.16" />
-                    <BrushTransition Property="BorderBrush" Duration="0:0:0.16" />
-                </Transitions>
-            </Setter>
-        </Style>
-        <Style Selector="Button:pointerover">
-            <Setter Property="Background" Value="#F3F3F6" />
-            <Setter Property="BorderBrush" Value="#C8C8CE" />
-        </Style>
-        <Style Selector="Button:pressed">
-            <Setter Property="Background" Value="#E9E9EE" />
-        </Style>
-        <Style Selector="Button.primary">
-            <Setter Property="Background" Value="#007AFF" />
-            <Setter Property="Foreground" Value="#FFFFFF" />
-            <Setter Property="BorderBrush" Value="#0071EB" />
-        </Style>
-        <Style Selector="Button.primary:pointerover">
-            <Setter Property="Background" Value="#1685FF" />
-            <Setter Property="BorderBrush" Value="#1685FF" />
-        </Style>
-        <Style Selector="Button.danger">
-            <Setter Property="Background" Value="#FFF2F0" />
-            <Setter Property="Foreground" Value="#D92D20" />
-            <Setter Property="BorderBrush" Value="#F3D0CB" />
-        </Style>
-        <Style Selector="Button.danger:pointerover">
-            <Setter Property="Background" Value="#FFE7E3" />
-            <Setter Property="BorderBrush" Value="#E9B8B1" />
-        </Style>
-        <Style Selector="Border.panel">
-            <Setter Property="Background" Value="#FFFFFF" />
-            <Setter Property="BorderBrush" Value="#E5E5EA" />
-            <Setter Property="BorderThickness" Value="1" />
+
+        
+        <Style Selector="TextBlock">
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
         </Style>
         <Style Selector="TextBlock.eyebrow">
             <Setter Property="FontSize" Value="10" />
             <Setter Property="FontWeight" Value="Bold" />
-            <Setter Property="Foreground" Value="#86868B" />
+            <Setter Property="LetterSpacing" Value="0.8" />
+            <Setter Property="Foreground" Value="{DynamicResource TextTertiaryBrush}" />
         </Style>
-        <Style Selector="TextBox">
-            <Setter Property="Background" Value="#FFFFFF" />
-            <Setter Property="Foreground" Value="#1D1D1F" />
-            <Setter Property="BorderBrush" Value="#D8D8DE" />
-            <Setter Property="CornerRadius" Value="9" />
-            <Setter Property="Padding" Value="12,9" />
+        <Style Selector="TextBlock.secondary">
+            <Setter Property="Foreground" Value="{DynamicResource TextSecondaryBrush}" />
+        </Style>
+        <Style Selector="TextBlock.tertiary">
+            <Setter Property="Foreground" Value="{DynamicResource TextTertiaryBrush}" />
+        </Style>
+        <Style Selector="TextBlock.title">
+            <Setter Property="FontSize" Value="30" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="LetterSpacing" Value="-0.6" />
+        </Style>
+        <Style Selector="TextBlock.section">
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="LetterSpacing" Value="0" />
+        </Style>
+
+        
+        <Style Selector="Button">
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="{TemplateBinding CornerRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            BoxShadow="{Binding (local:UiEffects.Shadow), RelativeSource={RelativeSource TemplatedParent}}">
+                        <ContentPresenter x:Name="PART_ContentPresenter"
+                                          Content="{TemplateBinding Content}"
+                                          ContentTemplate="{TemplateBinding ContentTemplate}"
+                                          HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                          VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                          Foreground="{TemplateBinding Foreground}"
+                                          RecognizesAccessKey="True" />
+                    </Border>
+                </ControlTemplate>
+            </Setter>
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="12,7" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="FontWeight" Value="Medium" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
             <Setter Property="Transitions">
                 <Transitions>
-                    <BrushTransition Property="BorderBrush" Duration="0:0:0.16" />
+                    <BrushTransition Property="Background" Duration="0:0:0.2" />
+                    <BrushTransition Property="BorderBrush" Duration="0:0:0.2" />
+                    <BrushTransition Property="Foreground" Duration="0:0:0.2" />
+                    <BoxShadowsTransition Property="(local:UiEffects.Shadow)" Duration="0:0:0.22" />
+                    <DoubleTransition Property="Opacity" Duration="0:0:0.18" />
+                </Transitions>
+            </Setter>
+        </Style>
+        
+        <Style Selector="Button:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button:pressed">
+            <Setter Property="Background" Value="{DynamicResource PressedBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button:disabled">
+            <Setter Property="Opacity" Value="0.45" />
+        </Style>
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource AccentTextBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.primary:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHoverBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.primary:pressed">
+            <Setter Property="Background" Value="{DynamicResource AccentPressedBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.danger">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="{DynamicResource DangerBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource DangerBorderBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.danger:pointerover">
+            <Setter Property="Background" Value="{DynamicResource DangerSoftBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource DangerBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 6 18 0 #33FF3B30" />
+        </Style>
+        <Style Selector="Button.danger:pressed">
+            <Setter Property="Background" Value="{DynamicResource DangerSoftBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource DangerBrush}" />
+        </Style>
+        <Style Selector="Button.ghost">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.ghost:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+        </Style>
+        <Style Selector="Button.icon">
+            <Setter Property="Width" Value="30" />
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.icon:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 4 12 0 #220A84FF" />
+        </Style>
+        
+        <Style Selector="Button.toolbar">
+            
+            <Setter Property="Focusable" Value="False" />
+            <Setter Property="Padding" Value="8,5" />
+            <Setter Property="MinWidth" Value="32" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+        <Style Selector="Button.toolbar:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 4 12 0 #220A84FF" />
+        </Style>
+        <Style Selector="Button.toolbar:pressed">
+            <Setter Property="Background" Value="{DynamicResource PressedBrush}" />
+        </Style>
+        
+        <Style Selector="Button.bar">
+            <Setter Property="Padding" Value="10,5" />
+            <Setter Property="MinHeight" Value="28" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.bar.primary">
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource AccentTextBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.bar.primary:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHoverBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.bar.primary:pressed">
+            <Setter Property="Background" Value="{DynamicResource AccentPressedBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+        </Style>
+
+        
+        <Style Selector="Border.panel">
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="BoxShadow" Value="0 2 14 0 #0C000000" />
+        </Style>
+        <Style Selector="Border.card">
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="10" />
+        </Style>
+        <Style Selector="Border.hairline">
+            <Setter Property="Background" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="Height" Value="1" />
+        </Style>
+
+        
+        <Style Selector="TextBox">
+            <Setter Property="Background" Value="{DynamicResource SurfaceAltBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="11,8" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="SelectionBrush" Value="{DynamicResource AccentSoftBrush}" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="BorderBrush" Duration="0:0:0.14" />
                 </Transitions>
             </Setter>
         </Style>
         <Style Selector="TextBox:focus">
-            <Setter Property="BorderBrush" Value="#007AFF" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" />
         </Style>
         <Style Selector="TextBox.editor">
-            <Setter Property="Background" Value="#FFFFFF" />
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
             <Setter Property="BorderThickness" Value="0" />
             <Setter Property="Padding" Value="20" />
         </Style>
-        <Style Selector="ComboBox">
-            <Setter Property="Background" Value="#FFFFFF" />
-            <Setter Property="Foreground" Value="#1D1D1F" />
-            <Setter Property="BorderBrush" Value="#D8D8DE" />
-            <Setter Property="CornerRadius" Value="9" />
-            <Setter Property="Padding" Value="10,6" />
+        
+        <Style Selector="Border#MarkdownEditorHost TextBox">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="0" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="FontSize" Value="15" />
         </Style>
+        <Style Selector="Border#MarkdownEditorHost TextBox:focus">
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+        </Style>
+        
+        <Style Selector="Border.MdQuote, Border.MdLiveQuote">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="BorderThickness" Value="3,0,0,0" />
+            <Setter Property="CornerRadius" Value="0" />
+            <Setter Property="Padding" Value="14,4,0,4" />
+            <Setter Property="Margin" Value="0,2" />
+        </Style>
+
+        
+        <Style Selector="ComboBox">
+            <Setter Property="Background" Value="{DynamicResource SurfaceAltBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="10,6" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="MinHeight" Value="32" />
+        </Style>
+        <Style Selector="ComboBox:pointerover /template/ Border#Background">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+        </Style>
+        <Style Selector="ComboBoxItem">
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Padding" Value="9,6" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+
+        
         <Style Selector="ListBox">
             <Setter Property="Background" Value="Transparent" />
             <Setter Property="BorderThickness" Value="0" />
         </Style>
+        <Style Selector="ListBoxItem">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0,1" />
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:0.2" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="ListBoxItem /template/ ContentPresenter">
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.16" />
+                </Transitions>
+            </Setter>
+        </Style>
         <Style Selector="ListBoxItem:selected /template/ ContentPresenter">
-            <Setter Property="Background" Value="#DFEBFF" />
-            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Background" Value="{DynamicResource SelectionBrush}" />
         </Style>
         <Style Selector="ListBoxItem:pointerover /template/ ContentPresenter">
-            <Setter Property="Background" Value="#E9E9EE" />
-            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+        </Style>
+
+        
+        <Style Selector="ContextMenu">
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="6" />
+        </Style>
+        <Style Selector="MenuItem">
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Padding" Value="10,7" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+        
+        <Style Selector="ToolTip">
+            <Setter Property="Background" Value="{DynamicResource TooltipBackgroundBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TooltipForegroundBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource TooltipBorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Padding" Value="9,5" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="{TemplateBinding CornerRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            BoxShadow="0 8 20 0 #40000000">
+                        <TextBlock Text="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}"
+                                   Foreground="{DynamicResource TooltipForegroundBrush}"
+                                   FontSize="{TemplateBinding FontSize}"
+                                   FontWeight="Medium" />
+                    </Border>
+                </ControlTemplate>
+            </Setter>
+        </Style>
+        <Style Selector="Button.caption">
+            <Setter Property="Width" Value="34" />
+            <Setter Property="Height" Value="26" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.caption:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.caption.close:pointerover">
+            <Setter Property="Background" Value="#E81123" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 6 16 0 #55E81123" />
+        </Style>
+        <Style Selector="Button.caption.close:pointerover PathIcon">
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="Button.developer">
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="10,6" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 4 12 0 #330A84FF" />
+        </Style>
+        <Style Selector="Button.developer:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHoverBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentHoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 8 20 0 #550A84FF" />
+        </Style>
+        <Style Selector="Button.developer:pressed">
+            <Setter Property="Background" Value="{DynamicResource AccentPressedBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentPressedBrush}" />
+        </Style>
+        <Style Selector="Button.media">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 2 8 0 #16000000" />
+        </Style>
+        <Style Selector="Button.media:pointerover">
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 8 20 0 #400A84FF" />
+        </Style>
+        <Style Selector="ProgressBar">
+            <Setter Property="Height" Value="4" />
+            <Setter Property="CornerRadius" Value="2" />
+            <Setter Property="Background" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource AccentBrush}" />
+        </Style>
+        
+        <Style Selector="Border.align-center TextBlock">
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+        <Style Selector="Border.align-right TextBlock">
+            <Setter Property="TextAlignment" Value="Right" />
+        </Style>
+        <Style Selector="Border.align-center TextBox">
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+        <Style Selector="Border.align-right TextBox">
+            <Setter Property="TextAlignment" Value="Right" />
+        </Style>
+        
+        <Style Selector="Border.embed-image">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="ClipToBounds" Value="True" />
+            <Setter Property="Margin" Value="0,4,0,8" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+        <Style Selector="Border.embed-image:pointerover">
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+        </Style>
+        <Style Selector="Border.embed-resize">
+            
+            <Setter Property="Width" Value="24" />
+            <Setter Property="Height" Value="24" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Background" Value="#66FFFFFF" />
+            <Setter Property="BorderBrush" Value="#33000000" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
+            <Setter Property="VerticalAlignment" Value="Bottom" />
+            <Setter Property="Margin" Value="0,0,2,2" />
+        </Style>
+        <Style Selector="Border.embed-resize:pointerover">
+            <Setter Property="Background" Value="#FFFFFFFF" />
+        </Style>
+        
+        <Style Selector="Button.embed-resize-hit">
+            <Setter Property="Width" Value="24" />
+            <Setter Property="Height" Value="24" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <ContentPresenter Content="{TemplateBinding Content}"
+                                      HorizontalAlignment="Stretch"
+                                      VerticalAlignment="Stretch" />
+                </ControlTemplate>
+            </Setter>
+        </Style>
+        <Style Selector="Button.active">
+            <Setter Property="Background" Value="{DynamicResource AccentSoftBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource AccentBrush}" />
+        </Style>
+        <Style Selector="Border.embed-player">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Margin" Value="0,4,0,8" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="{DynamicResource SurfaceAltBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+        
+        <Style Selector="Button.embed-remove">
+            <Setter Property="Width" Value="24" />
+            <Setter Property="Height" Value="24" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="FontSize" Value="19" />
+            <Setter Property="CornerRadius" Value="0" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Foreground" Value="#FFFFFFFF" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.embed-remove:pointerover">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#FFFFFFFF" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Border.embed-video">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Margin" Value="0,4,0,8" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="#000000" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+        <Style Selector="Border.embed-player:pointerover">
+            <Setter Property="Background" Value="{DynamicResource SurfaceAltBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+        </Style>
+        <Style Selector="Button.toolbar.active">
+            <Setter Property="Background" Value="{DynamicResource AccentSoftBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+
+        
+        <Style Selector="Button.nav">
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="8,3" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="FontWeight" Value="Normal" />
+            <Setter Property="Foreground" Value="{DynamicResource TextSecondaryBrush}" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.nav PathIcon">
+            <Setter Property="Foreground" Value="{DynamicResource TextSecondaryBrush}" />
+        </Style>
+        <Style Selector="Button.nav:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+        </Style>
+        <Style Selector="Button.nav.active">
+            <Setter Property="Background" Value="{DynamicResource SelectionBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+            <Setter Property="FontWeight" Value="Medium" />
+        </Style>
+        <Style Selector="Button.nav.active PathIcon">
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+        </Style>
+        <Style Selector="Button.nav:pointerover PathIcon">
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+        </Style>
+
+        
+        <Style Selector="Button.menu">
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="9,4" />
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="FontWeight" Value="Normal" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.menu:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.menu.danger">
+            <Setter Property="Foreground" Value="{DynamicResource DangerBrush}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+        </Style>
+        <Style Selector="Button.menu.danger:pointerover">
+            <Setter Property="Background" Value="{DynamicResource DangerSoftBrush}" />
+        </Style>
+
+        <Style Selector="Button.compose">
+            <Setter Property="Width" Value="30" />
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="CornerRadius" Value="15" />
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.compose:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHoverBrush}" />
+        </Style>
+
+        <Style Selector="Border.popover">
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="8" />
+            <Setter Property="BoxShadow" Value="0 14 36 0 #30000000" />
+        </Style>
+
+        <Style Selector="TextBox.search">
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="27,4,9,4" />
+            <Setter Property="Background" Value="{DynamicResource SurfaceAltBrush}" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+        </Style>
+
+        <Style Selector="ComboBox.flat">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="MinHeight" Value="28" />
+            <Setter Property="Padding" Value="6,2" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+        </Style>
+        <Style Selector="ComboBox.flat:pointerover /template/ Border#Background">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+        </Style>
+        <Style Selector="ComboBox.chrome">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="MinHeight" Value="26" />
+            <Setter Property="Padding" Value="6,1" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+        <Style Selector="ComboBox.chrome:pointerover /template/ Border#Background">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+        </Style>
+
+        
+        <Style Selector="Border.embed-audio">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Margin" Value="0,6,0,10" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="{DynamicResource SurfaceBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource HairlineBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="ClipToBounds" Value="True" />
+        </Style>
+        <Style Selector="Button.audio-play">
+            <Setter Property="Width" Value="38" />
+            <Setter Property="Height" Value="38" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="CornerRadius" Value="19" />
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.audio-play:pointerover">
+            <Setter Property="Background" Value="{DynamicResource AccentHoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Border.audio-track">
+            <Setter Property="Height" Value="4" />
+            <Setter Property="CornerRadius" Value="2" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Background" Value="{DynamicResource HairlineBrush}" />
+        </Style>
+        <Style Selector="Border.audio-fill">
+            <Setter Property="Height" Value="4" />
+            <Setter Property="CornerRadius" Value="2" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+        </Style>
+        <Style Selector="Border.audio-knob">
+            <Setter Property="Width" Value="9" />
+            <Setter Property="Height" Value="9" />
+            <Setter Property="CornerRadius" Value="5" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="IsVisible" Value="False" />
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}" />
+        </Style>
+        <Style Selector="Border.audio-track:pointerover Border.audio-knob">
+            <Setter Property="IsVisible" Value="True" />
+        </Style>
+        <Style Selector="Border.audio-volume-track">
+            <Setter Property="Height" Value="3" />
+            <Setter Property="CornerRadius" Value="1.5" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Background" Value="{DynamicResource HairlineBrush}" />
+        </Style>
+        <Style Selector="Border.audio-volume-fill">
+            <Setter Property="Height" Value="3" />
+            <Setter Property="CornerRadius" Value="1.5" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="{DynamicResource TextTertiaryBrush}" />
+        </Style>
+        <Style Selector="Button.audio-volume">
+            <Setter Property="Width" Value="26" />
+            <Setter Property="Height" Value="26" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="Button.audio-volume:pointerover">
+            <Setter Property="Background" Value="{DynamicResource HoverBrush}" />
+            <Setter Property="(local:UiEffects.Shadow)" Value="0 0 0 0 #00000000" />
+        </Style>
+        <Style Selector="TextBlock.audio-time">
+            <Setter Property="FontSize" Value="10.5" />
+            <Setter Property="Foreground" Value="{DynamicResource TextTertiaryBrush}" />
+        </Style>
+        <Style Selector="Path.audio-volume-icon">
+            <Setter Property="Fill" Value="{DynamicResource TextSecondaryBrush}" />
+        </Style>
+        <Style Selector="PathIcon.audio-meta-icon">
+            <Setter Property="Foreground" Value="{DynamicResource TextTertiaryBrush}" />
+        </Style>
+        
+        <Style Selector="Border#EditorTypingGlow">
+            <Setter Property="Transitions">
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:0.45" Easing="CubicEaseOut" />
+                </Transitions>
+            </Setter>
+        </Style>
+        
+        <Style Selector="Border#MarkdownEditorHost">
+            <Setter Property="Transitions">
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:0.12"
+                                      Easing="CubicEaseOut" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="TextBlock.note-tags">
+            <Setter Property="Transitions">
+                <Transitions>
+                    <DoubleTransition Property="Opacity" Duration="0:0:0.24" />
+                </Transitions>
+            </Setter>
         </Style>
     </Application.Styles>
 </Application>
