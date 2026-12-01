@@ -90,4 +90,4 @@ finally {
     }
 }
 
-Write-Host "Avalonia installer created: $installerPath
+Write-Host ('Avalonia installer created: {0}' -f $installerPath)
